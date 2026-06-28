@@ -1,0 +1,10 @@
+{
+  "name": "infra-task-manager-backend",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "build": "mvn clean compile",
+    "dev": "echo 'Backend is executed manually or through IDE'",
+    "test": "mvn test"
+  }
+}

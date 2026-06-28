@@ -1,0 +1,68 @@
+# ==========================================
+# Infra Task Manager Git Ignore Configuration
+# ==========================================
+
+# 1. OS & System temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+
+# 2. IDEs & Editors configurations
+.idea/
+.vscode/
+.metadata/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.factorypath
+bin/
+out/
+
+
+# 3. Package Managers & Build Tools (Node & Turborepo)
+node_modules/
+.turbo/
+dist/
+build/
+.npm
+package-lock.json.log
+
+# 4. Frontend-specific ignores
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# 5. Backend-specific ignores (Maven & Spring Boot)
+backend/target/
+backend/logs/
+backend/*.log
+backend/out/
+.mvn/
+mvnw
+mvnw.cmd
+
+# 6. Logging & Runtime generated resources
+logs/
+*.log
+temp/
+tmp/
+.gradle/
+.settings/
+
+# 7. AI agent workspaces & configurations (Local Only)
+.agents/
+.gemini/
+scratch/
+walkthrough.md
+task.md
+implementation_plan.md
+system_specification.md
+*.pdf
